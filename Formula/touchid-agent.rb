@@ -22,9 +22,9 @@
 class TouchidAgent < Formula
   desc "macOS SSH agent backed by the Secure Enclave and Touch ID"
   homepage "https://github.com/ignaciojimenez/touchid-agent"
-  version "0.9.2"
+  version "0.9.3"
   url "https://github.com/ignaciojimenez/touchid-agent/releases/download/v#{version}/touchid-agent-v#{version}-darwin-universal.tar.gz"
-  sha256 "cd5538d3bdddf130a8dc631cee8d56a996a89a7f34cfb0b2c579630467d4c1f4"
+  sha256 "6d4e79567210dfdee693aac43335d0338b02d9ba2c6f1531fe4f7c1066ff9610"
   license "MIT"
 
   # macOS-only (notarized universal Mach-O). The minimum — macOS 11, for
